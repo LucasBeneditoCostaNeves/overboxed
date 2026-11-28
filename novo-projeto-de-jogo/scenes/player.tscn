@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8hq2kg57vv85"]
+
+[ext_resource type="PackedScene" uid="uid://dvt113v4eu5xh" path="res://assets/kenney_mini-characters/character-worker.glb" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://vi32hlmrwk07" path="res://scripts/player.gd" id="2_script"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.2
+height = 0.7
+
+[node name="player" type="CharacterBody3D"]
+script = ExtResource("2_script")
+
+[node name="model" parent="." instance=ExtResource("1_3vyb7")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+shape = SubResource("CapsuleShape3D_1")
