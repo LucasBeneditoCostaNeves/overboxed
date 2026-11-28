@@ -1,13 +1,37 @@
-[gd_scene load_steps=3 format=3 uid="uid://dk7dcnk03pryo"]
+[gd_scene load_steps=4 format=3 uid="uid://dk7dcnk03pryo"]
 
 [ext_resource type="PackedScene" uid="uid://m3ibfu8lidlo" path="res://scenes/distribution_center_structure.tscn" id="1_jirdo"]
 [ext_resource type="PackedScene" uid="uid://b8hq2kg57vv85" path="res://scenes/player.tscn" id="2_bt44k"]
+[ext_resource type="PackedScene" path="res://scenes/box.tscn" id="3_box"]
 
 [node name="Level1" type="Node3D"]
 
 [node name="distribution_center_structure" parent="." instance=ExtResource("1_jirdo")]
 
 [node name="player" parent="distribution_center_structure" instance=ExtResource("2_bt44k")]
+
+[node name="Boxes" type="Node3D" parent="."]
+
+[node name="Box1" parent="Boxes" instance=ExtResource("3_box")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="Box2" parent="Boxes" instance=ExtResource("3_box")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -2)
+code = "B333"
+
+[node name="Box3" parent="Boxes" instance=ExtResource("3_box")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -2)
+code = "C777"
+weight = 1
+
+[node name="Box4" parent="Boxes" instance=ExtResource("3_box")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -1)
+code = "A124"
+weight = 1
+
+[node name="Box5" parent="Boxes" instance=ExtResource("3_box")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 1.5)
+code = "D555"
 
 [node name="Camera3D" type="Camera3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.5, 0.866025, 0, -0.866025, 0.5, 0, 11.26, 6.25)
