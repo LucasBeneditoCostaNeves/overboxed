@@ -36,6 +36,8 @@ _subresources={
 "nodes": {
 "PATH:wall": {
 "generate/physics": true,
+"physics/layer": 2,
+"physics/mask": 4,
 "physics/shape_type": 1
 }
 }
