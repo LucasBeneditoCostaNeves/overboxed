@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://dk7dcnk03pryo"]
+
+[ext_resource type="PackedScene" uid="uid://m3ibfu8lidlo" path="res://scenes/distribution_center_structure.tscn" id="1_jirdo"]
+[ext_resource type="PackedScene" uid="uid://b8hq2kg57vv85" path="res://scenes/player.tscn" id="2_bt44k"]
+
+[node name="Level1" type="Node3D"]
+
+[node name="distribution_center_structure" parent="." instance=ExtResource("1_jirdo")]
+
+[node name="player" parent="distribution_center_structure" instance=ExtResource("2_bt44k")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866025, 0, -0.866025, 0.5, 0, 11.26, 6.25)
+current = true
+fov = 32.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 8, 0)
+shadow_enabled = true
