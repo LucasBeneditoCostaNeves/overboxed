@@ -1,0 +1,1420 @@
+[gd_scene load_steps=10 format=3 uid="uid://d1ryciafl5d7n"]
+
+[ext_resource type="PackedScene" uid="uid://cavv8se80xn1t" path="res://assets/kenney_mini-forest_1.0.1/patch-grass.glb" id="1_58ubr"]
+[ext_resource type="PackedScene" uid="uid://bebkt81d21d3s" path="res://assets/kenney_mini-forest_1.0.1/patch-dirt.glb" id="2_movw8"]
+[ext_resource type="PackedScene" uid="uid://m3ibfu8lidlo" path="res://scenes/distribution_center_structure.tscn" id="2_rqxma"]
+[ext_resource type="PackedScene" uid="uid://depoqkufv3ynt" path="res://assets/kenney_mini-forest_1.0.1/plant.glb" id="4_movw8"]
+[ext_resource type="PackedScene" uid="uid://cnp28akt0bais" path="res://assets/kenney_mini-forest_1.0.1/rocks-high.glb" id="5_2jj31"]
+[ext_resource type="PackedScene" uid="uid://c4fgkbbl6h8wq" path="res://assets/kenney_mini-forest_1.0.1/rocks-ramp.glb" id="6_drx7m"]
+[ext_resource type="PackedScene" uid="uid://bfn8m7igvujr" path="res://assets/kenney_mini-forest_1.0.1/stones.glb" id="7_3br4m"]
+[ext_resource type="PackedScene" uid="uid://b7o08qvg7hrm7" path="res://assets/kenney_mini-forest_1.0.1/tree-high.glb" id="8_4lp1f"]
+[ext_resource type="PackedScene" uid="uid://cdaen7fb5mxrp" path="res://assets/kenney_mini-forest_1.0.1/tree.glb" id="9_07bxp"]
+
+[node name="city" type="Node3D"]
+
+[node name="outdoor" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+
+[node name="patch-grass2" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.82761, 0.117495, 3.32155)
+
+[node name="patch-grass3" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.82761, 0.117495, 2.54957)
+
+[node name="patch-grass4" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25728, 0.117495, 2.54957)
+
+[node name="patch-grass5" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25728, 0.117495, 3.32988)
+
+[node name="patch-grass6" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25728, 0.117495, 4.17454)
+
+[node name="patch-grass7" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.51674, 0.117495, 4.17454)
+
+[node name="patch-grass8" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.76837, 0.117495, 4.17454)
+
+[node name="patch-grass9" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9837, 0.117495, 4.17454)
+
+[node name="patch-grass10" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.17974, 0.117495, 4.17454)
+
+[node name="patch-grass11" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.345386, 0.117495, 4.17454)
+
+[node name="patch-grass12" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.402664, 0.117495, 4.17454)
+
+[node name="patch-grass13" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.20452, 0.117495, 4.17454)
+
+[node name="patch-grass14" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.00544, 0.117495, 4.17454)
+
+[node name="patch-grass15" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7499, 0.117495, 4.17454)
+
+[node name="patch-grass16" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.51511, 0.117495, 4.17454)
+
+[node name="patch-grass17" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 4.17454)
+
+[node name="patch-grass18" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 3.39699)
+
+[node name="patch-grass19" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 2.62197)
+
+[node name="patch-grass20" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 1.88244)
+
+[node name="patch-grass21" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 1.15979)
+
+[node name="patch-grass22" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, 0.466351)
+
+[node name="patch-grass51" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 4.17454)
+
+[node name="patch-grass52" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 3.39699)
+
+[node name="patch-grass53" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 2.62197)
+
+[node name="patch-grass54" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 1.88244)
+
+[node name="patch-grass55" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 1.15979)
+
+[node name="patch-grass56" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.10869, 0.117495, 0.466351)
+
+[node name="patch-grass57" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 4.17454)
+
+[node name="patch-grass58" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 3.39699)
+
+[node name="patch-grass59" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 2.62197)
+
+[node name="patch-grass60" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 1.88244)
+
+[node name="patch-grass61" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 1.15979)
+
+[node name="patch-grass62" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.92059, 0.117495, 0.466351)
+
+[node name="patch-grass63" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.59718, 0.117495, 4.17454)
+
+[node name="patch-grass64" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.59718, 0.117495, 3.39699)
+
+[node name="patch-grass65" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.59718, 0.117495, 2.62197)
+
+[node name="patch-grass66" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.59718, 0.117495, 1.88244)
+
+[node name="patch-grass67" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.59718, 0.117495, 1.15979)
+
+[node name="patch-grass68" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.57148, 0.117495, 0.466351)
+
+[node name="patch-grass23" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -1.10485)
+
+[node name="patch-grass97" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.02013, 0.117495, -1.10485)
+
+[node name="patch-grass98" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75117, 0.117495, -1.10485)
+
+[node name="patch-grass99" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.60754, 0.117495, -1.10485)
+
+[node name="patch-grass100" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.60754, 0.117495, -1.10485)
+
+[node name="patch-grass24" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -1.77764)
+
+[node name="patch-grass25" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -2.4612)
+
+[node name="patch-grass26" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -3.24318)
+
+[node name="patch-grass27" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -3.98809)
+
+[node name="patch-grass28" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -4.7083)
+
+[node name="patch-grass29" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -5.48848)
+
+[node name="patch-grass30" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -4.67825)
+
+[node name="patch-grass137" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -5.54425)
+
+[node name="patch-grass138" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -6.35252)
+
+[node name="patch-grass139" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -6.73851)
+
+[node name="patch-grass140" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -6.73851)
+
+[node name="patch-grass141" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -7.54573)
+
+[node name="patch-grass142" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.43395, 0.117495, -7.54573)
+
+[node name="patch-grass69" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -1.77764)
+
+[node name="patch-grass70" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -2.4612)
+
+[node name="patch-grass71" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -3.24318)
+
+[node name="patch-grass72" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -3.98809)
+
+[node name="patch-grass73" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -4.7083)
+
+[node name="patch-grass74" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -5.48848)
+
+[node name="patch-grass75" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2403, 0.117495, -4.67825)
+
+[node name="patch-grass76" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -1.77764)
+
+[node name="patch-grass77" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -2.4612)
+
+[node name="patch-grass78" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -3.24318)
+
+[node name="patch-grass79" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -3.98809)
+
+[node name="patch-grass80" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -4.7083)
+
+[node name="patch-grass81" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -5.48848)
+
+[node name="patch-grass82" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98952, 0.117495, -4.67825)
+
+[node name="patch-grass83" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -1.77764)
+
+[node name="patch-grass84" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -2.4612)
+
+[node name="patch-grass85" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -3.24318)
+
+[node name="patch-grass86" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -3.98809)
+
+[node name="patch-grass87" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -4.7083)
+
+[node name="patch-grass88" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -5.48848)
+
+[node name="patch-grass89" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.73954, 0.117495, -4.67825)
+
+[node name="patch-grass90" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -1.77764)
+
+[node name="patch-grass91" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -2.4612)
+
+[node name="patch-grass92" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -3.24318)
+
+[node name="patch-grass93" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -3.98809)
+
+[node name="patch-grass94" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -4.7083)
+
+[node name="patch-grass95" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -5.48848)
+
+[node name="patch-grass143" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -6.23693)
+
+[node name="patch-grass144" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -6.23693)
+
+[node name="patch-grass145" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.79604, 0.117495, -6.23693)
+
+[node name="patch-grass146" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -5.45675)
+
+[node name="patch-grass147" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.23693)
+
+[node name="patch-grass148" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -5.45675)
+
+[node name="patch-grass149" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.23693)
+
+[node name="patch-grass150" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -6.97319)
+
+[node name="patch-grass151" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -6.97319)
+
+[node name="patch-grass152" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.86137, 0.117495, -6.97319)
+
+[node name="patch-grass153" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.193)
+
+[node name="patch-grass154" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.97319)
+
+[node name="patch-grass155" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.193)
+
+[node name="patch-grass156" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.97319)
+
+[node name="patch-grass157" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.24047, 0.117495, -7.58877)
+
+[node name="patch-grass158" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.04682, 0.117495, -7.58877)
+
+[node name="patch-grass159" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.86137, 0.117495, -7.58877)
+
+[node name="patch-grass160" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.80858)
+
+[node name="patch-grass161" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -7.58877)
+
+[node name="patch-grass162" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -6.80858)
+
+[node name="patch-grass163" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.61139, 0.117495, -7.58877)
+
+[node name="patch-grass96" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.73954, 0.117495, -4.67825)
+
+[node name="patch-grass31" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.61124, 0.117495, -4.80034)
+
+[node name="patch-grass32" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81255, 0.117495, -4.80034)
+
+[node name="patch-grass33" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07469, 0.117495, -4.80034)
+
+[node name="patch-grass34" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207879, 0.117495, -4.80034)
+
+[node name="patch-grass35" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.606167, 0.117495, -4.80034)
+
+[node name="patch-grass36" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38569, 0.117495, -4.80034)
+
+[node name="patch-grass37" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18651, 0.117495, -4.80034)
+
+[node name="patch-grass38" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.96335, 0.117495, -4.80034)
+
+[node name="patch-grass39" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.70779, 0.117495, -4.80034)
+
+[node name="patch-grass101" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.61124, 0.117495, -5.50556)
+
+[node name="patch-grass102" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81255, 0.117495, -5.50556)
+
+[node name="patch-grass103" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07469, 0.117495, -5.50556)
+
+[node name="patch-grass104" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207879, 0.117495, -5.50556)
+
+[node name="patch-grass105" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.606167, 0.117495, -5.50556)
+
+[node name="patch-grass106" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38569, 0.117495, -5.50556)
+
+[node name="patch-grass107" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18651, 0.117495, -5.50556)
+
+[node name="patch-grass108" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.96335, 0.117495, -5.50556)
+
+[node name="patch-grass109" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.70779, 0.117495, -5.50556)
+
+[node name="patch-grass110" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.61124, 0.117495, -6.2685)
+
+[node name="patch-grass111" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81255, 0.117495, -6.2685)
+
+[node name="patch-grass112" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07469, 0.117495, -6.2685)
+
+[node name="patch-grass113" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207879, 0.117495, -6.2685)
+
+[node name="patch-grass114" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.606167, 0.117495, -6.2685)
+
+[node name="patch-grass115" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38569, 0.117495, -6.2685)
+
+[node name="patch-grass116" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18651, 0.117495, -6.2685)
+
+[node name="patch-grass117" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.96335, 0.117495, -6.2685)
+
+[node name="patch-grass118" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.70779, 0.117495, -6.2685)
+
+[node name="patch-grass119" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.61124, 0.117495, -6.9616)
+
+[node name="patch-grass120" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81255, 0.117495, -6.9616)
+
+[node name="patch-grass121" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07469, 0.117495, -6.9616)
+
+[node name="patch-grass122" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207879, 0.117495, -6.9616)
+
+[node name="patch-grass123" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.606167, 0.117495, -6.9616)
+
+[node name="patch-grass124" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38569, 0.117495, -6.9616)
+
+[node name="patch-grass125" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18651, 0.117495, -6.9616)
+
+[node name="patch-grass126" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.96335, 0.117495, -6.9616)
+
+[node name="patch-grass127" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.70779, 0.117495, -6.9616)
+
+[node name="patch-grass128" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.61124, 0.117495, -7.59002)
+
+[node name="patch-grass129" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.81255, 0.117495, -7.59002)
+
+[node name="patch-grass130" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.07469, 0.117495, -7.59002)
+
+[node name="patch-grass131" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207879, 0.117495, -7.59002)
+
+[node name="patch-grass132" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.606167, 0.117495, -7.59002)
+
+[node name="patch-grass133" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.38569, 0.117495, -7.59002)
+
+[node name="patch-grass134" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18651, 0.117495, -7.59002)
+
+[node name="patch-grass135" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.96335, 0.117495, -7.59002)
+
+[node name="patch-grass136" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.70779, 0.117495, -7.59002)
+
+[node name="patch-grass40" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4936, 0.117495, -4.80034)
+
+[node name="patch-grass164" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4936, 0.117495, -5.5628)
+
+[node name="patch-grass165" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4936, 0.117495, -6.27693)
+
+[node name="patch-grass166" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4936, 0.117495, -6.94778)
+
+[node name="patch-grass167" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4936, 0.117495, -7.57115)
+
+[node name="patch-grass168" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.43388, 0.117495, 1.21741)
+
+[node name="patch-grass169" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.65369, 0.117495, 1.21762)
+
+[node name="patch-grass170" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.46371, 0.117495, 0.410886)
+
+[node name="patch-grass171" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.59772, 0.117495, 0.411113)
+
+[node name="patch-grass172" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.78944, 0.117495, 0.411325)
+
+[node name="patch-grass173" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.40346, 0.117495, 0.411426)
+
+[node name="patch-grass174" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.40346, 0.117495, 0.411426)
+
+[node name="patch-grass175" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.59623, 0.117495, 0.411637)
+
+[node name="patch-grass176" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.59623, 0.117495, 0.411637)
+
+[node name="patch-grass177" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.43409, 0.117495, 2.02377)
+
+[node name="patch-grass178" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.6539, 0.117495, 2.02397)
+
+[node name="patch-grass179" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.46392, 0.117495, 1.21724)
+
+[node name="patch-grass180" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.43428, 0.117495, 2.77298)
+
+[node name="patch-grass181" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.6541, 0.117495, 2.77318)
+
+[node name="patch-grass182" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.46412, 0.117495, 1.96645)
+
+[node name="patch-grass183" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.43448, 0.117495, 3.523)
+
+[node name="patch-grass184" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.6543, 0.117495, 3.52321)
+
+[node name="patch-grass185" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.46432, 0.117495, 2.71648)
+
+[node name="patch-grass186" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.43448, 0.117495, 3.523)
+
+[node name="patch-grass187" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.6543, 0.117495, 3.52321)
+
+[node name="patch-grass188" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.90525, 0.117495, 1.21781)
+
+[node name="patch-grass189" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.90546, 0.117495, 2.02417)
+
+[node name="patch-grass190" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.90565, 0.117495, 2.77338)
+
+[node name="patch-grass191" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.68603, 0.117495, 3.5232)
+
+[node name="patch-grass192" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.90585, 0.117495, 3.5234)
+
+[node name="patch-grass193" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.68603, 0.117495, 3.5232)
+
+[node name="patch-grass194" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.90585, 0.117495, 3.5234)
+
+[node name="patch-grass195" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.16899, 0.117495, 1.21801)
+
+[node name="patch-grass196" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.1692, 0.117495, 2.02436)
+
+[node name="patch-grass197" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.1694, 0.117495, 2.77357)
+
+[node name="patch-grass198" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.94978, 0.117495, 3.52339)
+
+[node name="patch-grass199" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.16959, 0.117495, 3.5236)
+
+[node name="patch-grass200" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.94978, 0.117495, 3.52339)
+
+[node name="patch-grass201" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.16959, 0.117495, 3.5236)
+
+[node name="patch-grass202" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55341, 0.117495, 1.21817)
+
+[node name="patch-grass203" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55362, 0.117495, 2.02452)
+
+[node name="patch-grass204" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55382, 0.117495, 2.77373)
+
+[node name="patch-grass205" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.3342, 0.117495, 3.52355)
+
+[node name="patch-grass206" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55401, 0.117495, 3.52376)
+
+[node name="patch-grass207" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.3342, 0.117495, 3.52355)
+
+[node name="patch-grass208" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55401, 0.117495, 3.52376)
+
+[node name="patch-grass209" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.46432, 0.117495, 2.71648)
+
+[node name="patch-grass210" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.34141, 0.117495, -0.41179)
+
+[node name="patch-grass211" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.3412, 0.117495, -1.21048)
+
+[node name="patch-grass212" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.341, 0.117495, -1.94835)
+
+[node name="patch-grass213" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.34078, 0.117495, -2.81515)
+
+[node name="patch-grass214" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.34056, 0.117495, -3.6292)
+
+[node name="patch-grass215" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.34036, 0.117495, -4.40872)
+
+[node name="patch-grass216" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.34015, 0.117495, -5.20954)
+
+[node name="patch-grass217" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.33995, 0.117495, -5.98638)
+
+[node name="patch-grass218" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.33975, 0.117495, -6.73082)
+
+[node name="patch-grass219" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63619, 0.117495, -0.411605)
+
+[node name="patch-grass220" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63598, 0.117495, -1.21029)
+
+[node name="patch-grass221" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63579, 0.117495, -1.94816)
+
+[node name="patch-grass222" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63556, 0.117495, -2.81497)
+
+[node name="patch-grass223" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63535, 0.117495, -3.62901)
+
+[node name="patch-grass224" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63515, 0.117495, -4.40853)
+
+[node name="patch-grass225" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63494, 0.117495, -5.20936)
+
+[node name="patch-grass226" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63473, 0.117495, -5.98619)
+
+[node name="patch-grass227" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.63454, 0.117495, -6.73064)
+
+[node name="patch-grass228" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87325, 0.117495, -0.411405)
+
+[node name="patch-grass229" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87304, 0.117495, -1.21009)
+
+[node name="patch-grass230" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87285, 0.117495, -1.94796)
+
+[node name="patch-grass231" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87262, 0.117495, -2.81477)
+
+[node name="patch-grass232" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87241, 0.117495, -3.62881)
+
+[node name="patch-grass233" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.8722, 0.117495, -4.40833)
+
+[node name="patch-grass234" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87199, 0.117495, -5.20916)
+
+[node name="patch-grass235" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87179, 0.117495, -5.98599)
+
+[node name="patch-grass236" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.87159, 0.117495, -6.73044)
+
+[node name="patch-grass237" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.18015, 0.117495, -0.411224)
+
+[node name="patch-grass238" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17994, 0.117495, -1.20991)
+
+[node name="patch-grass239" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17974, 0.117495, -1.94778)
+
+[node name="patch-grass240" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17952, 0.117495, -2.81459)
+
+[node name="patch-grass241" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.1793, 0.117495, -3.62863)
+
+[node name="patch-grass242" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.1791, 0.117495, -4.40815)
+
+[node name="patch-grass243" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17889, 0.117495, -5.20897)
+
+[node name="patch-grass244" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17869, 0.117495, -5.98581)
+
+[node name="patch-grass245" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.17849, 0.117495, -6.73026)
+
+[node name="patch-grass246" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55173, 0.117495, -0.411059)
+
+[node name="patch-grass247" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55152, 0.117495, -1.20975)
+
+[node name="patch-grass248" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55132, 0.117495, -1.94762)
+
+[node name="patch-grass249" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.5511, 0.117495, -2.81442)
+
+[node name="patch-grass250" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55088, 0.117495, -3.62847)
+
+[node name="patch-grass251" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55068, 0.117495, -4.40799)
+
+[node name="patch-grass252" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55047, 0.117495, -5.20881)
+
+[node name="patch-grass253" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55027, 0.117495, -5.98565)
+
+[node name="patch-grass254" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.55007, 0.117495, -6.73009)
+
+[node name="patch-grass255" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -7.33955, 0.117495, -7.51663)
+
+[node name="patch-grass256" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -6.57709, 0.117495, -7.51644)
+
+[node name="patch-grass257" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.86296, 0.117495, -7.51625)
+
+[node name="patch-grass258" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -5.19211, 0.117495, -7.51607)
+
+[node name="patch-grass259" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-0.000261827, 0, -1, 0, 1, 0, 1, 0, -0.000261827, -4.56874, 0.117495, -7.51591)
+
+[node name="patch-grass260" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.07103, 0.117495, 4.09439)
+
+[node name="patch-grass261" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.07874, 0.117495, 4.87453)
+
+[node name="patch-grass262" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.26426, 0.117495, 4.07231)
+
+[node name="patch-grass263" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.27281, 0.117495, 4.93826)
+
+[node name="patch-grass264" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.2808, 0.117495, 5.7465)
+
+[node name="patch-grass265" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.28461, 0.117495, 6.13246)
+
+[node name="patch-grass266" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.28461, 0.117495, 6.13246)
+
+[node name="patch-grass267" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.29259, 0.117495, 6.93965)
+
+[node name="patch-grass268" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.29259, 0.117495, 6.93965)
+
+[node name="patch-grass269" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.87735, 0.117495, 4.08642)
+
+[node name="patch-grass270" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.88506, 0.117495, 4.86657)
+
+[node name="patch-grass271" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.07057, 0.117495, 4.06434)
+
+[node name="patch-grass272" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.62653, 0.117495, 4.07902)
+
+[node name="patch-grass273" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.63423, 0.117495, 4.85917)
+
+[node name="patch-grass274" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.81975, 0.117495, 4.05694)
+
+[node name="patch-grass275" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.37651, 0.117495, 4.07161)
+
+[node name="patch-grass276" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.38422, 0.117495, 4.85176)
+
+[node name="patch-grass277" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.56974, 0.117495, 4.04953)
+
+[node name="patch-grass278" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.37651, 0.117495, 4.07161)
+
+[node name="patch-grass279" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.38422, 0.117495, 4.85176)
+
+[node name="patch-grass280" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.08614, 0.117495, 5.62294)
+
+[node name="patch-grass281" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.89245, 0.117495, 5.61498)
+
+[node name="patch-grass282" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.64163, 0.117495, 5.60758)
+
+[node name="patch-grass283" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.38391, 0.117495, 4.82002)
+
+[node name="patch-grass284" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39161, 0.117495, 5.60017)
+
+[node name="patch-grass285" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.38391, 0.117495, 4.82002)
+
+[node name="patch-grass286" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39161, 0.117495, 5.60017)
+
+[node name="patch-grass287" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.09341, 0.117495, 6.35916)
+
+[node name="patch-grass288" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.89972, 0.117495, 6.3512)
+
+[node name="patch-grass289" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.6489, 0.117495, 6.3438)
+
+[node name="patch-grass290" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39118, 0.117495, 5.55624)
+
+[node name="patch-grass291" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39889, 0.117495, 6.33639)
+
+[node name="patch-grass292" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39118, 0.117495, 5.55624)
+
+[node name="patch-grass293" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39889, 0.117495, 6.33639)
+
+[node name="patch-grass294" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.09949, 0.117495, 6.97471)
+
+[node name="patch-grass295" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.9058, 0.117495, 6.96675)
+
+[node name="patch-grass296" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.65498, 0.117495, 6.95935)
+
+[node name="patch-grass297" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39726, 0.117495, 6.17179)
+
+[node name="patch-grass298" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.40497, 0.117495, 6.95194)
+
+[node name="patch-grass299" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.39726, 0.117495, 6.17179)
+
+[node name="patch-grass300" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.40497, 0.117495, 6.95194)
+
+[node name="patch-grass301" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.56974, 0.117495, 4.04953)
+
+[node name="patch-grass302" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.442797, 0.117495, 4.20252)
+
+[node name="patch-grass303" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.355853, 0.117495, 4.21041)
+
+[node name="patch-grass304" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.09368, 0.117495, 4.2177)
+
+[node name="patch-grass305" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.96045, 0.117495, 4.22626)
+
+[node name="patch-grass306" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.77446, 0.117495, 4.2343)
+
+[node name="patch-grass307" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.55394, 0.117495, 4.242)
+
+[node name="patch-grass308" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.35472, 0.117495, 4.24991)
+
+[node name="patch-grass309" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.13152, 0.117495, 4.25759)
+
+[node name="patch-grass310" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.87593, 0.117495, 4.26494)
+
+[node name="patch-grass311" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.449764, 0.117495, 4.9077)
+
+[node name="patch-grass312" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.348887, 0.117495, 4.91559)
+
+[node name="patch-grass313" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.08672, 0.117495, 4.92288)
+
+[node name="patch-grass314" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.95348, 0.117495, 4.93144)
+
+[node name="patch-grass315" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.76749, 0.117495, 4.93948)
+
+[node name="patch-grass316" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.54697, 0.117495, 4.94718)
+
+[node name="patch-grass317" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.34775, 0.117495, 4.95509)
+
+[node name="patch-grass318" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.12455, 0.117495, 4.96277)
+
+[node name="patch-grass319" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.9658, 0.117495, 4.97012)
+
+[node name="patch-grass320" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.4573, 0.117495, 5.67061)
+
+[node name="patch-grass321" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.34135, 0.117495, 5.6785)
+
+[node name="patch-grass322" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.07918, 0.117495, 5.68579)
+
+[node name="patch-grass323" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.94595, 0.117495, 5.69435)
+
+[node name="patch-grass324" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.75995, 0.117495, 5.70239)
+
+[node name="patch-grass325" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.53943, 0.117495, 5.71009)
+
+[node name="patch-grass326" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.34022, 0.117495, 5.718)
+
+[node name="patch-grass327" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.11702, 0.117495, 5.72567)
+
+[node name="patch-grass328" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.95826, 0.117495, 5.73303)
+
+[node name="patch-grass329" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.464147, 0.117495, 6.36368)
+
+[node name="patch-grass330" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.334503, 0.117495, 6.37157)
+
+[node name="patch-grass331" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.07233, 0.117495, 6.37885)
+
+[node name="patch-grass332" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.9391, 0.117495, 6.38742)
+
+[node name="patch-grass333" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.75311, 0.117495, 6.39546)
+
+[node name="patch-grass334" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.53259, 0.117495, 6.40316)
+
+[node name="patch-grass335" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.33337, 0.117495, 6.41107)
+
+[node name="patch-grass336" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.11017, 0.117495, 6.41874)
+
+[node name="patch-grass337" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.95142, 0.117495, 6.4261)
+
+[node name="patch-grass338" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.470354, 0.117495, 6.99206)
+
+[node name="patch-grass339" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.328296, 0.117495, 6.99996)
+
+[node name="patch-grass340" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.06613, 0.117495, 7.00724)
+
+[node name="patch-grass341" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.93289, 0.117495, 7.01581)
+
+[node name="patch-grass342" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.7469, 0.117495, 7.02385)
+
+[node name="patch-grass343" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.52638, 0.117495, 7.03155)
+
+[node name="patch-grass344" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.32716, 0.117495, 7.03946)
+
+[node name="patch-grass345" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.10396, 0.117495, 7.04713)
+
+[node name="patch-grass346" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.94521, 0.117495, 7.05449)
+
+[node name="patch-grass347" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.48852, 0.117495, 4.27271)
+
+[node name="patch-grass348" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.57783, 0.117495, 5.03513)
+
+[node name="patch-grass349" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.57078, 0.117495, 5.74922)
+
+[node name="patch-grass350" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.56415, 0.117495, 6.42004)
+
+[node name="patch-grass351" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.55799, 0.117495, 7.04338)
+
+[node name="patch-grass352" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.13191, 0.117495, 4.09439)
+
+[node name="patch-grass353" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.13962, 0.117495, 4.87453)
+
+[node name="patch-grass354" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.32514, 0.117495, 4.07231)
+
+[node name="patch-grass355" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.33369, 0.117495, 4.93826)
+
+[node name="patch-grass356" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.34167, 0.117495, 5.7465)
+
+[node name="patch-grass357" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.34549, 0.117495, 6.13246)
+
+[node name="patch-grass358" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.34549, 0.117495, 6.13246)
+
+[node name="patch-grass359" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.35346, 0.117495, 6.93965)
+
+[node name="patch-grass360" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.35346, 0.117495, 6.93965)
+
+[node name="patch-grass361" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.93823, 0.117495, 4.08642)
+
+[node name="patch-grass362" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.94593, 0.117495, 4.86657)
+
+[node name="patch-grass363" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.13145, 0.117495, 4.06434)
+
+[node name="patch-grass364" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.6874, 0.117495, 4.07902)
+
+[node name="patch-grass365" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.69511, 0.117495, 4.85917)
+
+[node name="patch-grass366" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.88062, 0.117495, 4.05694)
+
+[node name="patch-grass367" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.43739, 0.117495, 4.07161)
+
+[node name="patch-grass368" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.4451, 0.117495, 4.85176)
+
+[node name="patch-grass369" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.63061, 0.117495, 4.04953)
+
+[node name="patch-grass370" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.43739, 0.117495, 4.07161)
+
+[node name="patch-grass371" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.4451, 0.117495, 4.85176)
+
+[node name="patch-grass372" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.14701, 0.117495, 5.62294)
+
+[node name="patch-grass373" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.95333, 0.117495, 5.61498)
+
+[node name="patch-grass374" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.7025, 0.117495, 5.60758)
+
+[node name="patch-grass375" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.44478, 0.117495, 4.82002)
+
+[node name="patch-grass376" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45249, 0.117495, 5.60017)
+
+[node name="patch-grass377" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.44478, 0.117495, 4.82002)
+
+[node name="patch-grass378" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45249, 0.117495, 5.60017)
+
+[node name="patch-grass379" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.15429, 0.117495, 6.35916)
+
+[node name="patch-grass380" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.9606, 0.117495, 6.3512)
+
+[node name="patch-grass381" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.70977, 0.117495, 6.3438)
+
+[node name="patch-grass382" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45206, 0.117495, 5.55624)
+
+[node name="patch-grass383" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45976, 0.117495, 6.33639)
+
+[node name="patch-grass384" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45206, 0.117495, 5.55624)
+
+[node name="patch-grass385" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45976, 0.117495, 6.33639)
+
+[node name="patch-grass386" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.16037, 0.117495, 6.97471)
+
+[node name="patch-grass387" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.96668, 0.117495, 6.96675)
+
+[node name="patch-grass388" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.71586, 0.117495, 6.95935)
+
+[node name="patch-grass389" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45814, 0.117495, 6.17179)
+
+[node name="patch-grass390" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.46585, 0.117495, 6.95194)
+
+[node name="patch-grass391" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.45814, 0.117495, 6.17179)
+
+[node name="patch-grass392" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -7.46585, 0.117495, 6.95194)
+
+[node name="patch-grass393" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -6.63061, 0.117495, 4.04953)
+
+[node name="patch-grass394" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.50367, 0.117495, 4.20252)
+
+[node name="patch-grass395" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.70502, 0.117495, 4.21041)
+
+[node name="patch-grass396" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.96719, 0.117495, 4.2177)
+
+[node name="patch-grass397" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.10043, 0.117495, 4.22626)
+
+[node name="patch-grass398" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.286421, 0.117495, 4.2343)
+
+[node name="patch-grass399" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.493061, 0.117495, 4.242)
+
+[node name="patch-grass400" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.29384, 0.117495, 4.24991)
+
+[node name="patch-grass401" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.07064, 0.117495, 4.25759)
+
+[node name="patch-grass402" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.81505, 0.117495, 4.26494)
+
+[node name="patch-grass403" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.51064, 0.117495, 4.9077)
+
+[node name="patch-grass404" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.71199, 0.117495, 4.91559)
+
+[node name="patch-grass405" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.97416, 0.117495, 4.92288)
+
+[node name="patch-grass406" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.10739, 0.117495, 4.93144)
+
+[node name="patch-grass407" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.293388, 0.117495, 4.93948)
+
+[node name="patch-grass408" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.486095, 0.117495, 4.94718)
+
+[node name="patch-grass409" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.28688, 0.117495, 4.95509)
+
+[node name="patch-grass410" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.06368, 0.117495, 4.96277)
+
+[node name="patch-grass411" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.80809, 0.117495, 4.97012)
+
+[node name="patch-grass412" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.51818, 0.117495, 5.67061)
+
+[node name="patch-grass413" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.71953, 0.117495, 5.6785)
+
+[node name="patch-grass414" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.9817, 0.117495, 5.68579)
+
+[node name="patch-grass415" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.11493, 0.117495, 5.69435)
+
+[node name="patch-grass416" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.300925, 0.117495, 5.70239)
+
+[node name="patch-grass417" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.478558, 0.117495, 5.71009)
+
+[node name="patch-grass418" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.27934, 0.117495, 5.718)
+
+[node name="patch-grass419" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.05614, 0.117495, 5.72567)
+
+[node name="patch-grass420" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.80055, 0.117495, 5.73303)
+
+[node name="patch-grass421" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.52502, 0.117495, 6.36368)
+
+[node name="patch-grass422" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.72637, 0.117495, 6.37157)
+
+[node name="patch-grass423" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.98854, 0.117495, 6.37885)
+
+[node name="patch-grass424" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.12178, 0.117495, 6.38742)
+
+[node name="patch-grass425" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.307771, 0.117495, 6.39546)
+
+[node name="patch-grass426" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.471712, 0.117495, 6.40316)
+
+[node name="patch-grass427" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.27249, 0.117495, 6.41107)
+
+[node name="patch-grass428" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.04929, 0.117495, 6.41874)
+
+[node name="patch-grass429" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.7937, 0.117495, 6.4261)
+
+[node name="patch-grass430" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -3.53123, 0.117495, 6.99206)
+
+[node name="patch-grass431" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -2.73258, 0.117495, 6.99996)
+
+[node name="patch-grass432" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.99475, 0.117495, 7.00724)
+
+[node name="patch-grass433" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.12799, 0.117495, 7.01581)
+
+[node name="patch-grass434" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.313978, 0.117495, 7.02385)
+
+[node name="patch-grass435" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.465504, 0.117495, 7.03155)
+
+[node name="patch-grass436" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.26629, 0.117495, 7.03946)
+
+[node name="patch-grass437" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.04309, 0.117495, 7.04713)
+
+[node name="patch-grass438" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 2.7875, 0.117495, 7.05449)
+
+[node name="patch-grass439" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.60083, 0.117495, 4.27271)
+
+[node name="patch-grass440" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.59329, 0.117495, 5.03513)
+
+[node name="patch-grass441" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.58624, 0.117495, 5.74922)
+
+[node name="patch-grass442" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.57961, 0.117495, 6.42004)
+
+[node name="patch-grass443" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 3.57345, 0.117495, 7.04338)
+
+[node name="patch-grass41" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -4.08752)
+
+[node name="patch-grass42" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -3.26179)
+
+[node name="patch-grass43" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -2.53976)
+
+[node name="patch-grass44" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -1.74679)
+
+[node name="patch-grass45" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -1.00951)
+
+[node name="patch-grass46" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, -0.255635)
+
+[node name="patch-grass47" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, 0.460195)
+
+[node name="patch-grass48" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, 1.19156)
+
+[node name="patch-grass49" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, 1.7306)
+
+[node name="patch-grass50" parent="outdoor" instance=ExtResource("1_58ubr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.489, 0.117495, 1.7306)
+
+[node name="patch-dirt2" parent="outdoor" instance=ExtResource("2_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.40055, 0.0723927, -0.287884)
+
+[node name="patch-dirt3" parent="outdoor" instance=ExtResource("2_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.00049, 0.0723927, -0.287884)
+
+[node name="patch-dirt4" parent="outdoor" instance=ExtResource("2_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.73882, 0.0723927, -0.287884)
+
+[node name="patch-dirt6" parent="outdoor" instance=ExtResource("2_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.47022, 0.0723927, -0.287884)
+
+[node name="patch-dirt5" parent="outdoor" instance=ExtResource("2_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.73882, 0.0723927, -0.287884)
+
+[node name="distribution_center_structure" parent="." instance=ExtResource("2_rqxma")]
+visible = false
+
+[node name="plant2" parent="." instance=ExtResource("4_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.26697, -0.101131, 2.6917)
+
+[node name="rocks-high2" parent="." instance=ExtResource("5_2jj31")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.44997, 0, 6.10797)
+
+[node name="rocks-ramp2" parent="." instance=ExtResource("6_drx7m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.43106, 0.416096, 6.11489)
+
+[node name="stones2" parent="." instance=ExtResource("7_3br4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.36864, 0, 6.35435)
+
+[node name="stones3" parent="." instance=ExtResource("7_3br4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9381, 0, -5.04672)
+
+[node name="tree-high2" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2939, 0, -5.46885)
+
+[node name="tree-high3" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.14248, 0, 4.38149)
+
+[node name="tree2" parent="." instance=ExtResource("9_07bxp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.09746, 0, 3.01822)
+
+[node name="tree-high4" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.31516, 0, -5.04737)
+
+[node name="tree3" parent="." instance=ExtResource("9_07bxp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.01797, 0, -7.00227)
+
+[node name="tree-high5" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1474, 0, 6.40526)
+
+[node name="tree4" parent="." instance=ExtResource("9_07bxp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.826396, 0, 6.41999)
+
+[node name="tree-high6" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.00061, 0, 4.53967)
+
+[node name="tree-high7" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.92664, 0, 1.87814)
+
+[node name="tree-high8" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.637981, 0, -6.09159)
+
+[node name="plant3" parent="." instance=ExtResource("4_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.91894, 0, -2.51579)
+
+[node name="stones4" parent="." instance=ExtResource("7_3br4m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25943, 0, -4.21001)
+
+[node name="plant4" parent="." instance=ExtResource("4_movw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.68475, 0, -2.25405)
+
+[node name="tree-high9" parent="." instance=ExtResource("8_4lp1f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.87096, 0, -3.6905)
+
+[node name="tree5" parent="." instance=ExtResource("9_07bxp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.72085, 0, -5.13063)

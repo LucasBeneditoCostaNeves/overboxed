@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://dk7dcnk03pryo"]
+[gd_scene load_steps=5 format=3 uid="uid://dk7dcnk03pryo"]
 
 [ext_resource type="PackedScene" uid="uid://m3ibfu8lidlo" path="res://scenes/distribution_center_structure.tscn" id="1_jirdo"]
 [ext_resource type="PackedScene" uid="uid://b8hq2kg57vv85" path="res://scenes/player.tscn" id="2_bt44k"]
 [ext_resource type="PackedScene" path="res://scenes/box.tscn" id="3_box"]
+[ext_resource type="PackedScene" uid="uid://d1ryciafl5d7n" path="res://scenes/city.tscn" id="4_kx6l7"]
 
 [node name="Level1" type="Node3D"]
 
@@ -41,3 +42,5 @@ fov = 32.0
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 8, 0)
 shadow_enabled = true
+
+[node name="city" parent="." instance=ExtResource("4_kx6l7")]
